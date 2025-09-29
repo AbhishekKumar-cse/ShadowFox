@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abhishek Kumar | Portfolio</title>
+  <style>
+    /* --- Basic Styling --- */
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      height: 100vh;
+      background: linear-gradient(135deg, #0077b6, #00b4d8);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+    }
+    .btn {
+      background: white;
+      color: #0077b6;
+      padding: 10px 20px;
+      border-radius: 25px;
+      text-decoration: none;
+      margin: 5px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #023e8a;
+      color: white;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2rem;
+      color: #0077b6;
+    }
+    .skills, .projects, .contact {
+      display: grid;
+      gap: 20px;
+    }
+    .skills {
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      text-align: center;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    footer {
+      background: #0077b6;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header>
+    <h1>Hi, I'm Abhishek Kumar</h1>
+    <p>Aspiring Software Engineer | Problem Solver | Learner</p>
+    <a href="https://github.com/your-github" class="btn">GitHub</a>
+    <a href="https://linkedin.com/in/your-linkedin" class="btn">LinkedIn</a>
+    <a href="resume.pdf" class="btn">Resume</a>
+  </header>
+
+  <!-- About Section -->
+  <section>
+    <h2>About Me</h2>
+    <p>
+      I’m a Computer Science undergraduate passionate about Data Structures & Algorithms, 
+      full-stack web development, and open source. Currently preparing for 
+      <b>GATE CSE 2026</b> while building projects, exploring GSoC, and game development with Unity. 
+      I aim to contribute to impactful software solutions and stay placement-ready 
+      for top IITs, PSUs, and leading tech companies.
+    </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section>
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card">C / C++</div>
+      <div class="card">DSA & Problem Solving</div>
+      <div class="card">HTML / CSS / JS</div>
+      <div class="card">React & Node.js (Learning)</div>
+      <div class="card">Git / GitHub</div>
+      <div class="card">Unity Game Dev (Learning)</div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section>
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>💻 Coding Portfolio</h3>
+        <p>DSA & LeetCode solutions repo in C++.</p>
+        <a href="https://github.com/your-github/dsa" target="_blank">View Project</a>
+      </div>
+      <div class="card">
+        <h3>🌐 Web Dev Projects</h3>
+        <p>Personal web apps & practice projects.</p>
+        <a href="https://github.com/your-github/web" target="_blank">View Project</a>
+      </div>
+      <div class="card">
+        <h3>🎮 Voice of the Liar</h3>
+        <p>2D puzzle game for IIT Guwahati GameJam 2025.</p>
+        <a href="#" target="_blank">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section>
+    <h2>Contact</h2>
+    <div class="contact">
+      <p>📧 Email: yourname@email.com</p>
+      <p>💼 LinkedIn: <a href="https://linkedin.com/in/Abhishek-Kumar-cse">linkedin.com/in/your-linkedin</a></p>
+      <p>💻 GitHub: <a href="https://github.com/AbhishekKumar-cse">github.com/your-github</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Abhishek Kumar | Made with ❤️</p>
+  </footer>
+
+</body>
+</html>
